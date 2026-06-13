@@ -1,0 +1,20 @@
+{
+  "stage": "1010D_PREVIEW_LOCAL_STATE_AND_EVENT_BINDING",
+  "final_status": "XIAOJIAO_PREVIEW_LOCAL_STATE_AND_EVENT_BINDING_PASS",
+  "zip_path": "docs/audit_packages/xiaojiao_preview_local_state_and_event_binding_1010D.zip",
+  "zip_sha256": "62902AF6E30C724570ED6F0532F041710505E5D968007DB1D2DC303292989AFD",
+  "zip_entry_count": 7,
+  "zip_entries": [
+    "docs/foundation/xiaojiao_preview_local_state_and_event_binding_1010D.md",
+    "docs/foundation/xiaojiao_preview_local_state_and_event_binding_1010D.json",
+    "samples/xiaojiao_preview_local_state_and_event_binding_1010D/local_state_event_trace_1010D.json",
+    "docs/audit/xiaojiao_preview_local_state_and_event_binding_1010D_result.json",
+    "docs/audit/xiaojiao_preview_local_state_and_event_binding_1010D_report.md",
+    "scripts/validate_xiaojiao_preview_local_state_and_event_binding_1010D.py",
+    "docs/audit_packages/xiaojiao_preview_local_state_and_event_binding_1010D_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "forbidden_files_present": [],
+  "marker": "ALL_1010D_PREVIEW_LOCAL_STATE_AND_EVENT_BINDING_CHECKS_OK"
+}

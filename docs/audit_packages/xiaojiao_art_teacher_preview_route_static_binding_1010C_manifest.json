@@ -1,0 +1,20 @@
+{
+  "stage": "1010C_ART_TEACHER_PREVIEW_ROUTE_STATIC_BINDING",
+  "final_status": "XIAOJIAO_ART_TEACHER_PREVIEW_ROUTE_STATIC_BINDING_PASS",
+  "zip_path": "docs/audit_packages/xiaojiao_art_teacher_preview_route_static_binding_1010C.zip",
+  "zip_sha256": "791B71DE032C712E0E17012D9BC2F9E41F1770102CD16A47CC6EDFA140E639D5",
+  "zip_entry_count": 7,
+  "zip_entries": [
+    "docs/foundation/xiaojiao_art_teacher_preview_route_static_binding_1010C.md",
+    "docs/foundation/xiaojiao_art_teacher_preview_route_static_binding_1010C.json",
+    "samples/xiaojiao_art_teacher_preview_route_static_binding_1010C/static_binding_trace_1010C.json",
+    "docs/audit/xiaojiao_art_teacher_preview_route_static_binding_1010C_result.json",
+    "docs/audit/xiaojiao_art_teacher_preview_route_static_binding_1010C_report.md",
+    "scripts/validate_xiaojiao_art_teacher_preview_route_static_binding_1010C.py",
+    "docs/audit_packages/xiaojiao_art_teacher_preview_route_static_binding_1010C_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "forbidden_files_present": [],
+  "marker": "ALL_1010C_ART_TEACHER_PREVIEW_ROUTE_STATIC_BINDING_CHECKS_OK"
+}

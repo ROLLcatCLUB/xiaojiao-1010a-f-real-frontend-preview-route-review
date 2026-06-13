@@ -1,0 +1,20 @@
+{
+  "stage": "1010B_REAL_FRONTEND_INTAKE_AND_SAFE_MOUNT_PLAN",
+  "final_status": "XIAOJIAO_REAL_FRONTEND_INTAKE_AND_SAFE_MOUNT_PLAN_PASS",
+  "zip_path": "docs/audit_packages/xiaojiao_real_frontend_intake_and_safe_mount_plan_1010B.zip",
+  "zip_sha256": "57B9159B53B6D18C32A43D81F2BCEB815CD03B7CA54E15DA7BB09130221636FA",
+  "zip_entry_count": 7,
+  "zip_entries": [
+    "docs/foundation/xiaojiao_real_frontend_intake_and_safe_mount_plan_1010B.md",
+    "docs/foundation/xiaojiao_real_frontend_intake_and_safe_mount_plan_1010B.json",
+    "samples/xiaojiao_real_frontend_intake_and_safe_mount_plan_1010B/frontend_mount_plan_1010B.json",
+    "docs/audit/xiaojiao_real_frontend_intake_and_safe_mount_plan_1010B_result.json",
+    "docs/audit/xiaojiao_real_frontend_intake_and_safe_mount_plan_1010B_report.md",
+    "scripts/validate_xiaojiao_real_frontend_intake_and_safe_mount_plan_1010B.py",
+    "docs/audit_packages/xiaojiao_real_frontend_intake_and_safe_mount_plan_1010B_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "forbidden_files_present": [],
+  "marker": "ALL_1010B_REAL_FRONTEND_INTAKE_AND_SAFE_MOUNT_PLAN_CHECKS_OK"
+}

@@ -1,0 +1,20 @@
+{
+  "stage": "1010A_REAL_FRONTEND_PREVIEW_ROUTE_SCOPE_CONTRACT",
+  "final_status": "XIAOJIAO_REAL_FRONTEND_PREVIEW_ROUTE_SCOPE_CONTRACT_PASS",
+  "zip_path": "docs/audit_packages/xiaojiao_real_frontend_preview_route_scope_contract_1010A.zip",
+  "zip_sha256": "C042718DBAB5BE817F2920672B434E265842BEDE3C5FADD4A23172218C3CB3D9",
+  "zip_entry_count": 7,
+  "zip_entries": [
+    "docs/foundation/xiaojiao_real_frontend_preview_route_scope_contract_1010A.md",
+    "docs/foundation/xiaojiao_real_frontend_preview_route_scope_contract_1010A.json",
+    "samples/xiaojiao_real_frontend_preview_route_scope_contract_1010A/preview_route_scope_sample_1010A.json",
+    "docs/audit/xiaojiao_real_frontend_preview_route_scope_contract_1010A_result.json",
+    "docs/audit/xiaojiao_real_frontend_preview_route_scope_contract_1010A_report.md",
+    "scripts/validate_xiaojiao_real_frontend_preview_route_scope_contract_1010A.py",
+    "docs/audit_packages/xiaojiao_real_frontend_preview_route_scope_contract_1010A_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "forbidden_files_present": [],
+  "marker": "ALL_1010A_REAL_FRONTEND_PREVIEW_ROUTE_SCOPE_CONTRACT_CHECKS_OK"
+}

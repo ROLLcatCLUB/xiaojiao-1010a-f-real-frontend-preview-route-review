@@ -1,0 +1,49 @@
+{
+  "stage_id": "1010E",
+  "preview_route_path": "frontend/xiaojiao-preview.html",
+  "source_baseline": "1007O_R1_ART_TEACHER_PRODUCT_EXPERIENCE_DENOISE_POLISH",
+  "boundary_flags": {
+    "provider_called": false,
+    "model_called": false,
+    "api_key_configured": false,
+    "real_database_written": false,
+    "database_written": false,
+    "real_memory_written": false,
+    "memory_written": false,
+    "Feishu_written": false,
+    "formal_export_created": false,
+    "real_frontend_runtime_modified": true,
+    "frontend_runtime_modified": true,
+    "preview_route_only": true,
+    "default_route_changed": false,
+    "old_strong_agent_page_preserved": true,
+    "production_dependency_installed": false,
+    "real_resource_library_connected": false,
+    "teacher_control_runtime_entered": false,
+    "public_display_runtime_entered": false,
+    "student_side_runtime_entered": false,
+    "production_generation_performed": false,
+    "formal_writeback_performed": false,
+    "formal_apply_performed": false,
+    "auto_teacher_approval_performed": false,
+    "teacher_review_required": true
+  },
+  "preview_nav_entry_policy": {
+    "entry_file": "frontend/home.html",
+    "entry_selector": "[data-preview-route-entry='1010E']",
+    "label": "小教新工作面预览",
+    "not_default": true
+  },
+  "rollback_plan": [
+    "remove frontend/xiaojiao-preview.html",
+    "remove home quick-card data-preview-route-entry=1010E"
+  ],
+  "old_entry_preserved_check": [
+    "frontend/workbench/index.html exists",
+    "frontend/xiaobei_workbench.html exists"
+  ],
+  "default_route_unchanged_check": [
+    "frontend/index.html still redirects to home.html",
+    "home.html remains default page"
+  ]
+}

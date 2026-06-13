@@ -1,0 +1,61 @@
+{
+  "stage_id": "1010D",
+  "preview_route_path": "frontend/xiaojiao-preview.html",
+  "source_baseline": "1007O_R1_ART_TEACHER_PRODUCT_EXPERIENCE_DENOISE_POLISH",
+  "boundary_flags": {
+    "provider_called": false,
+    "model_called": false,
+    "api_key_configured": false,
+    "real_database_written": false,
+    "database_written": false,
+    "real_memory_written": false,
+    "memory_written": false,
+    "Feishu_written": false,
+    "formal_export_created": false,
+    "real_frontend_runtime_modified": true,
+    "frontend_runtime_modified": true,
+    "preview_route_only": true,
+    "default_route_changed": false,
+    "old_strong_agent_page_preserved": true,
+    "production_dependency_installed": false,
+    "real_resource_library_connected": false,
+    "teacher_control_runtime_entered": false,
+    "public_display_runtime_entered": false,
+    "student_side_runtime_entered": false,
+    "production_generation_performed": false,
+    "formal_writeback_performed": false,
+    "formal_apply_performed": false,
+    "auto_teacher_approval_performed": false,
+    "teacher_review_required": true
+  },
+  "local_state_schema": {
+    "current_surface": "string",
+    "lesson_draft_status": "pending_confirmation|confirmed",
+    "inquiry_section_minutes": "number",
+    "display_section_minutes": "number",
+    "handout_candidate_status": "string",
+    "teacher_review_required": "boolean",
+    "process_note_candidate": "string|null",
+    "intent_bar_phase": "collapsed|input|thinking|confirm|done",
+    "event_log": "array"
+  },
+  "local_event_schema": {
+    "type": "string",
+    "surface": "string",
+    "time": "ISO datetime",
+    "formal_apply_performed": false
+  },
+  "sample_event_log": [
+    "open_workbench",
+    "surface_focus",
+    "intent_bar_simple_action:探究短一点",
+    "generate_candidate_thinking",
+    "surface_candidate",
+    "surface_gate",
+    "quick_mark_recorded"
+  ],
+  "local_storage_keys": [
+    "xiaojiao_preview_state_1010D",
+    "xiaojiao_preview_event_log_1010D"
+  ]
+}

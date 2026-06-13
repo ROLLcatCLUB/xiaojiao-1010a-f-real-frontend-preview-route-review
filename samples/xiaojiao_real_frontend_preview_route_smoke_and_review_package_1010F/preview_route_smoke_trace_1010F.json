@@ -1,0 +1,68 @@
+{
+  "stage_id": "1010F",
+  "preview_route_path": "frontend/xiaojiao-preview.html",
+  "source_baseline": "1007O_R1_ART_TEACHER_PRODUCT_EXPERIENCE_DENOISE_POLISH",
+  "boundary_flags": {
+    "provider_called": false,
+    "model_called": false,
+    "api_key_configured": false,
+    "real_database_written": false,
+    "database_written": false,
+    "real_memory_written": false,
+    "memory_written": false,
+    "Feishu_written": false,
+    "formal_export_created": false,
+    "real_frontend_runtime_modified": true,
+    "frontend_runtime_modified": true,
+    "preview_route_only": true,
+    "default_route_changed": false,
+    "old_strong_agent_page_preserved": true,
+    "production_dependency_installed": false,
+    "real_resource_library_connected": false,
+    "teacher_control_runtime_entered": false,
+    "public_display_runtime_entered": false,
+    "student_side_runtime_entered": false,
+    "production_generation_performed": false,
+    "formal_writeback_performed": false,
+    "formal_apply_performed": false,
+    "auto_teacher_approval_performed": false,
+    "teacher_review_required": true
+  },
+  "smoke_checklist": {
+    "preview_route_exists": true,
+    "default_route_unchanged": true,
+    "old_strong_agent_page_preserved": true,
+    "preview_page_opens": true,
+    "core_click_path_works_by_static_binding": true,
+    "intent_bar_present": true,
+    "simple_intent_updates_state": true,
+    "complex_intent_thinking_confirm_present": true,
+    "handout_candidate_preview_present": true,
+    "teacher_review_gate_present": true,
+    "light_record_tag_present": true,
+    "provider_model_database_memory_feishu_export_false": true,
+    "no_default_route_switch": true
+  },
+  "click_path_trace": [
+    "open frontend/xiaojiao-preview.html",
+    "现在处理",
+    "探究短一点",
+    "重新设计这节课",
+    "出一版候选",
+    "进入确认",
+    "顺手记一笔"
+  ],
+  "user_review_questions": [
+    "这个 preview 是否可以替代强 Agent 作为未来默认方向？",
+    "是否先继续打磨页面？",
+    "是否进入 provider sandbox？",
+    "是否接真实资源上下文？",
+    "是否允许后续做 default route switch？"
+  ],
+  "next_stage_options": [
+    "provider_sandbox_planning",
+    "resource_context_planning",
+    "default_route_switch_planning",
+    "experience_polish_rerun"
+  ]
+}

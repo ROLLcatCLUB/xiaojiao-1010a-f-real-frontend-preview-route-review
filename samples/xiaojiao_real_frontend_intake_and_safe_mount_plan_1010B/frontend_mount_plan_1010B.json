@@ -1,0 +1,54 @@
+{
+  "stage_id": "1010B",
+  "preview_route_path": "frontend/xiaojiao-preview.html",
+  "source_baseline": "1007O_R1_ART_TEACHER_PRODUCT_EXPERIENCE_DENOISE_POLISH",
+  "boundary_flags": {
+    "provider_called": false,
+    "model_called": false,
+    "api_key_configured": false,
+    "real_database_written": false,
+    "database_written": false,
+    "real_memory_written": false,
+    "memory_written": false,
+    "Feishu_written": false,
+    "formal_export_created": false,
+    "real_frontend_runtime_modified": true,
+    "frontend_runtime_modified": true,
+    "preview_route_only": true,
+    "default_route_changed": false,
+    "old_strong_agent_page_preserved": true,
+    "production_dependency_installed": false,
+    "real_resource_library_connected": false,
+    "teacher_control_runtime_entered": false,
+    "public_display_runtime_entered": false,
+    "student_side_runtime_entered": false,
+    "production_generation_performed": false,
+    "formal_writeback_performed": false,
+    "formal_apply_performed": false,
+    "auto_teacher_approval_performed": false,
+    "teacher_review_required": true
+  },
+  "frontend_entry_inventory": {
+    "frontend_index": "frontend/index.html redirects to home.html",
+    "default_page": "frontend/home.html",
+    "legacy_workbench": "frontend/xiaobei_workbench.html redirects to frontend/workbench/index.html unless ?legacy is present",
+    "strong_agent_page": "frontend/workbench/index.html",
+    "structure": "static multi HTML with workbench subdirectory",
+    "safe_preview_path": "frontend/xiaojiao-preview.html"
+  },
+  "safe_mount_plan": {
+    "add_preview_html": "frontend/xiaojiao-preview.html",
+    "nav_entry": "frontend/home.html quick-card marked data-preview-route-entry=1010E",
+    "default_route_unchanged": true,
+    "rollback": [
+      "remove frontend/xiaojiao-preview.html",
+      "remove home.html quick-card data-preview-route-entry=1010E"
+    ]
+  },
+  "forbidden_modification_list": [
+    "do not modify frontend/index.html redirect",
+    "do not delete frontend/workbench/index.html",
+    "do not connect provider/runtime/API",
+    "do not write real data"
+  ]
+}

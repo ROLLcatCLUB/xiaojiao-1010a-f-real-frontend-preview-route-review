@@ -1,0 +1,20 @@
+{
+  "stage": "1010E_PREVIEW_NAV_ENTRY_AND_ROLLBACK_GUARD",
+  "final_status": "XIAOJIAO_PREVIEW_NAV_ENTRY_AND_ROLLBACK_GUARD_PASS",
+  "zip_path": "docs/audit_packages/xiaojiao_preview_nav_entry_and_rollback_guard_1010E.zip",
+  "zip_sha256": "EFF0900D3C1A0E95DFF7974D54B3486F02631F3C217F3E91F6B4E6D9053EFCCB",
+  "zip_entry_count": 7,
+  "zip_entries": [
+    "docs/foundation/xiaojiao_preview_nav_entry_and_rollback_guard_1010E.md",
+    "docs/foundation/xiaojiao_preview_nav_entry_and_rollback_guard_1010E.json",
+    "samples/xiaojiao_preview_nav_entry_and_rollback_guard_1010E/preview_nav_rollback_guard_1010E.json",
+    "docs/audit/xiaojiao_preview_nav_entry_and_rollback_guard_1010E_result.json",
+    "docs/audit/xiaojiao_preview_nav_entry_and_rollback_guard_1010E_report.md",
+    "scripts/validate_xiaojiao_preview_nav_entry_and_rollback_guard_1010E.py",
+    "docs/audit_packages/xiaojiao_preview_nav_entry_and_rollback_guard_1010E_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "forbidden_files_present": [],
+  "marker": "ALL_1010E_PREVIEW_NAV_ENTRY_AND_ROLLBACK_GUARD_CHECKS_OK"
+}

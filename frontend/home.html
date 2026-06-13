@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>首页 - 雕庄中心小学美术教学平台</title>
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<style>
+:root { --primary:#00b4d8; --primary-light:#00d4ff; --secondary:#6366f1; --success:#10b981; --danger:#ef4444; --warning:#f59e0b; --bg-primary:#f8fafc; --bg-card:#ffffff; --text-primary:#1e293b; --text-secondary:#64748b; --border:#e2e8f0; --radius-md:12px; --radius-lg:16px; --shadow-sm:0 1px 3px rgba(0,0,0,0.08); --shadow-md:0 4px 12px rgba(0,0,0,0.1); --shadow-lg:0 8px 24px rgba(0,0,0,0.12); }
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg-primary); min-height:100vh; color:var(--text-primary); }
+@keyframes fadeIn { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+@keyframes slideUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+.navbar { display:flex; align-items:center; justify-content:space-between; padding:0 20px; height:52px; background:var(--bg-card); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; box-shadow:var(--shadow-sm); }
+.navbar-brand { display:flex; align-items:center; gap:4px; white-space:nowrap; overflow:hidden; }
+.navbar-brand a { color:var(--text-secondary); text-decoration:none; font-size:0.88em; padding:6px 14px; border-radius:8px; transition:all 0.2s; font-weight:500; white-space:nowrap; flex-shrink:0; }
+.navbar-brand a:hover { color:var(--primary); background:rgba(0,180,216,0.08); }
+.navbar-brand a.active { color:var(--primary); font-weight:700; }
+.navbar-right { display:flex; align-items:center; gap:12px; flex-shrink:0; }
+.navbar-user { display:flex; align-items:center; gap:8px; padding:5px 10px; border-radius:20px; cursor:pointer; transition:background 0.2s; }
+.navbar-user:hover { background:var(--bg-primary); }
+.navbar-avatar { width:30px; height:30px; border-radius:50%; background:linear-gradient(135deg,var(--primary),var(--secondary)); display:flex; align-items:center; justify-content:center; font-size:0.85em; color:#fff; font-weight:600; flex-shrink:0; }
+.navbar-name { font-size:0.88em; color:var(--text-primary); font-weight:500; white-space:nowrap; }
+.navbar-dropdown-icon { font-size:0.7em; color:var(--text-secondary); }
+.navbar-dropdown { display:none; position:absolute; top:calc(100% + 4px); right:0; background:var(--bg-card); border:1px solid var(--border); border-radius:10px; box-shadow:var(--shadow-md); min-width:160px; overflow:hidden; z-index:200; }
+.navbar-dropdown.show { display:block; }
+.navbar-dropdown-item { display:block; width:100%; padding:10px 16px; font-size:0.88em; color:var(--text-primary); text-decoration:none; cursor:pointer; border:none; background:none; text-align:left; transition:background 0.15s; }
+.navbar-dropdown-item:hover { background:var(--bg-primary); }
+.navbar-dropdown-item.danger { color:var(--danger); }
+.navbar-dropdown-item.danger:hover { background:#fef2f2; }
+.container { max-width:900px; margin:0 auto; padding:0 20px 32px; animation:fadeIn 0.5s ease; }
+
+.welcome { padding:28px 0 20px; animation:slideUp 0.4s ease both; }
+.welcome h1 { font-size:26px; font-weight:700; color:var(--text-primary); margin-bottom:4px; }
+.welcome h1 span { color:var(--primary); }
+.welcome p { font-size:14px; color:var(--text-secondary); }
+
+.section-title { font-size:16px; font-weight:700; color:var(--text-primary); margin-bottom:14px; display:flex; align-items:center; gap:8px; }
+.section-title i { color:var(--primary); }
+
+.quick-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-bottom:20px; }
+.quick-card { background:white; border-radius:var(--radius-lg); padding:20px; box-shadow:var(--shadow-md); display:flex; align-items:center; gap:14px; cursor:pointer; transition:all 0.2s; text-decoration:none; color:var(--text-primary); animation:slideUp 0.4s ease both; }
+.quick-card:hover { transform:translateX(4px); box-shadow:0 8px 24px rgba(0,0,0,0.12); }
+.quick-card.blue:hover { border-left:3px solid var(--primary); }
+.quick-card.green:hover { border-left:3px solid var(--success); }
+.quick-card.orange:hover { border-left:3px solid var(--warning); }
+.quick-card.purple:hover { border-left:3px solid var(--secondary); }
+.quick-icon { width:52px; height:52px; border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:24px; flex-shrink:0; }
+.quick-icon.blue { background:rgba(0,180,216,0.12); color:var(--primary); }
+.quick-icon.green { background:rgba(16,185,129,0.12); color:var(--success); }
+.quick-icon.orange { background:rgba(245,158,11,0.12); color:var(--warning); }
+.quick-icon.purple { background:rgba(99,102,241,0.12); color:var(--secondary); }
+.quick-text h3 { font-size:15px; font-weight:700; margin-bottom:2px; }
+.quick-text p { font-size:12px; color:var(--text-secondary); }
+.quick-arrow { margin-left:auto; color:var(--text-secondary); font-size:14px; }
+
+.error-alert { background:white; border-radius:var(--radius-lg); padding:16px 20px; box-shadow:var(--shadow-md); border-left:4px solid var(--warning); display:flex; align-items:center; gap:12px; cursor:pointer; transition:all 0.2s; animation:slideUp 0.4s ease both; text-decoration:none; color:var(--text-primary); }
+.error-alert:hover { transform:translateX(4px); }
+.error-alert .icon { font-size:22px; color:var(--warning); }
+.error-alert .text h4 { font-size:14px; font-weight:700; color:var(--warning); margin-bottom:2px; }
+.error-alert .text p { font-size:12px; color:var(--text-secondary); }
+.error-alert .count { margin-left:auto; background:rgba(245,158,11,0.15); color:var(--warning); padding:4px 12px; border-radius:20px; font-size:13px; font-weight:700; }
+.error-alert .count.zero { background:rgba(16,185,129,0.15); color:var(--success); }
+
+.mobile-bottom-nav{display:none;}
+.mobile-bottom-nav{position:fixed;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.96);backdrop-filter:blur(16px);border:1px solid rgba(226,232,240,.95);border-radius:22px;box-shadow:0 18px 40px rgba(15,23,42,.14);padding:8px 6px;z-index:300;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;}
+.mobile-nav-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px 4px;border-radius:16px;text-decoration:none;color:var(--text-secondary);font-size:11px;font-weight:700;min-height:56px;}
+.mobile-nav-item i{font-size:18px;}
+.mobile-nav-item.active{background:linear-gradient(135deg,rgba(0,180,216,.16),rgba(99,102,241,.10));color:var(--primary);}
+
+.loading { text-align:center; padding:40px; color:var(--text-secondary); }
+.toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:#1e293b; color:white; padding:12px 24px; border-radius:10px; font-size:14px; z-index:9999; box-shadow:var(--shadow-lg); animation:slideUp 0.3s ease; }
+@media(max-width:900px){.quick-grid{grid-template-columns:1fr}}
+@media(max-width:720px){
+  body{padding-bottom:92px;background:linear-gradient(180deg,#eef7ff 0,#f7fbff 180px,var(--bg-primary) 180px);}
+  .navbar{padding:0 14px;}
+  .navbar-brand{gap:6px;overflow-x:auto;scrollbar-width:none;}
+  .navbar-brand::-webkit-scrollbar{display:none;}
+  .navbar-brand a{padding:6px 10px;font-size:13px;}
+  .navbar-brand a:not(.active):not(#navHome){display:none;}
+  .navbar-name{display:none;}
+  .container{padding:0 14px 8px;}
+  .welcome{padding:20px 0 14px;}
+  .welcome h1{font-size:22px;line-height:1.2;}
+  .welcome p{font-size:13px;}
+  .section-title{font-size:15px;margin-bottom:10px;}
+  .quick-grid{gap:10px;}
+  .quick-card{padding:16px;border-radius:14px;gap:12px;}
+  .quick-icon{width:46px;height:46px;font-size:20px;border-radius:12px;}
+  .error-alert{padding:14px 16px;border-radius:14px;}
+  .mobile-bottom-nav{display:grid;}
+}
+@media(max-width:500px){ .quick-grid{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-brand">
+    <a href="home.html" id="navHome" class="active">首页</a>
+    <a href="teacher_work.html" id="navWork">工作系统</a>
+    <a href="teacher_teach.html" id="navTeach">教学系统</a>
+    <a href="stats.html" id="navStats">📊 统计</a>
+  </div>
+  <div class="navbar-right">
+    <div class="navbar-user" id="navbarUser" onclick="toggleDropdown()">
+      <div class="navbar-avatar" id="navbarAvatar">?</div>
+      <span class="navbar-name" id="navbarName">加载中</span>
+      <span class="navbar-dropdown-icon">▼</span>
+    </div>
+    <div class="navbar-dropdown" id="navbarDropdown">
+      <a href="profile.html" class="navbar-dropdown-item" style="color:var(--primary)"><i class="fa-solid fa-user"></i> 个人信息</a>
+      <a href="stats.html" class="navbar-dropdown-item"><i class="fa-solid fa-chart-bar"></i> 数据统计</a>
+      <a href="error_manage.html" class="navbar-dropdown-item" style="color:var(--warning)"><i class="fa-solid fa-exclamation-triangle"></i> 问题文件</a>
+      <hr style="border:none;border-top:1px solid var(--border);margin:4px 0">
+      <button class="navbar-dropdown-item danger" onclick="logout()"><i class="fa-solid fa-right-from-bracket"></i> 退出登录</button>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="welcome">
+    <h1>欢迎回来，<span id="welcomeName">老师</span>！</h1>
+    <p id="welcomeDate">正在加载日期...</p>
+  </div>
+
+  <div class="section-title" style="animation:slideUp 0.4s 0.1s ease both"><i class="fa-solid fa-rocket"></i> 快捷入口</div>
+  <div class="quick-grid">
+    <a href="teacher_work.html" class="quick-card blue">
+      <div class="quick-icon blue"><i class="fa-solid fa-briefcase"></i></div>
+      <div class="quick-text"><h3>工作系统</h3><p>作品管理与AI评价</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="teacher_teach.html" class="quick-card green">
+      <div class="quick-icon green"><i class="fa-solid fa-chalkboard-teacher"></i></div>
+      <div class="quick-text"><h3>教学系统</h3><p>小备快速备课与精修入口</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="stats.html" class="quick-card purple">
+      <div class="quick-icon purple"><i class="fa-solid fa-chart-bar"></i></div>
+      <div class="quick-text"><h3>数据统计</h3><p>查看详细统计数据和图表</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="class_manage.html" class="quick-card orange">
+      <div class="quick-icon orange"><i class="fa-solid fa-users"></i></div>
+      <div class="quick-text"><h3>班级管理</h3><p>查看班级学生和作业情况</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="student_submit_kiosk.html" class="quick-card blue">
+      <div class="quick-icon blue"><i class="fa-solid fa-camera"></i></div>
+      <div class="quick-text"><h3>课堂提交机</h3><p>课堂快速提交作品<br>直接绑定到正确作业槽</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="assignment_slot_creator.html" class="quick-card orange">
+      <div class="quick-icon orange"><i class="fa-solid fa-folder-plus"></i></div>
+      <div class="quick-text"><h3>作业创建</h3><p>填写单元课时和评价重点<br>AI 生成作业说明</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="assignment_slot_manage.html" class="quick-card blue">
+      <div class="quick-icon blue"><i class="fa-solid fa-layer-group"></i></div>
+      <div class="quick-text"><h3>作业管理</h3><p>按年级和班级查看作业槽<br>管理学生提交状态</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="xiaoping_review.html" class="quick-card purple">
+      <div class="quick-icon purple"><i class="fa-solid fa-square-check"></i></div>
+      <div class="quick-text"><h3>小评工作台</h3><p>处理自动入池的审核包<br>手机端也可直接完成审核</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="creative_festival_collection.html" class="quick-card orange">
+      <div class="quick-icon orange"><i class="fa-solid fa-palette"></i></div>
+      <div class="quick-text"><h3>创艺嘉年华采集</h3><p>手机拍摄上传获奖作品<br>按年级奖项写回飞书</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="creative_festival_existing_lock.html" class="quick-card green">
+      <div class="quick-icon green"><i class="fa-solid fa-lock"></i></div>
+      <div class="quick-text"><h3>创艺已有作品锁奖</h3><p>从已拍作业中选择作品<br>直接锁定奖项</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="creative_festival_award_stats.html" class="quick-card purple">
+      <div class="quick-icon purple"><i class="fa-solid fa-file-excel"></i></div>
+      <div class="quick-text"><h3>创艺奖项统计</h3><p>预览获奖学生名单<br>下载 Excel 表格</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="xiaojiao-preview.html" class="quick-card green" data-preview-route-entry="1010E">
+      <div class="quick-icon green"><i class="fa-solid fa-flask"></i></div>
+      <div class="quick-text"><h3>小教新工作面预览</h3><p>非默认预览入口<br>不接模型，不写入正式数据</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+    <a href="routine_manage.html" class="quick-card green">
+      <div class="quick-icon green"><i class="fa-solid fa-clipboard-list"></i></div>
+      <div class="quick-text"><h3>课堂常规</h3><p>课堂扣分记录与统计分析</p></div>
+      <i class="fa-solid fa-chevron-right quick-arrow"></i>
+    </a>
+  </div>
+
+  <a href="error_manage.html" class="error-alert" id="errorAlert" style="display:none">
+    <div class="icon"><i class="fa-solid fa-exclamation-triangle"></i></div>
+    <div class="text"><h4>有 <span id="errorAlertCount">0</span> 个问题文件待处理</h4><p>点击查看并认领处理</p></div>
+    <div class="count" id="errorAlertCount2">0</div>
+  </a>
+</div>
+
+<nav class="mobile-bottom-nav" aria-label="手机主导航">
+  <a href="home.html" class="mobile-nav-item active"><i class="fa-solid fa-house"></i><span>首页</span></a>
+  <a href="teacher_work.html" class="mobile-nav-item"><i class="fa-solid fa-briefcase"></i><span>工作</span></a>
+  <a href="student_submit_kiosk.html" class="mobile-nav-item"><i class="fa-solid fa-camera"></i><span>提交</span></a>
+  <a href="xiaoping_review.html" class="mobile-nav-item"><i class="fa-solid fa-square-check"></i><span>小评</span></a>
+</nav>
+
+<script>
+const BASE = 'https://www.dzsmartedu.cn/api';
+
+function init() {
+  const stored = localStorage.getItem('artUser');
+  const user = stored ? JSON.parse(stored) : { name: '预览用户' };
+  document.getElementById('navbarAvatar').textContent = (user.name || '?').charAt(0).toUpperCase();
+  document.getElementById('navbarName').textContent = (user.name || '?') + '老师';
+  document.getElementById('welcomeName').textContent = user.name + '老师';
+  const now = new Date();
+  const weekdays = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
+  document.getElementById('welcomeDate').textContent =
+    now.getFullYear() + '年' + (now.getMonth()+1) + '月' + now.getDate() + '日 ' + weekdays[now.getDay()];
+  loadErrorAlert();
+}
+
+async function loadErrorAlert() {
+  const errorsRes = await fetch(BASE + '/error_files/list')
+    .then(r => r.json())
+    .catch(() => ({success:false,errors:[]}));
+  const errors = (errorsRes.errors || []).filter(e => e.status === 'pending');
+
+  if (errors.length > 0) {
+    document.getElementById('errorAlert').style.display = 'flex';
+    document.getElementById('errorAlertCount').textContent = errors.length;
+    document.getElementById('errorAlertCount2').textContent = errors.length;
+    document.getElementById('errorAlertCount2').className = 'count';
+  }
+}
+
+function toggleDropdown() {
+  document.getElementById('navbarDropdown').classList.toggle('show');
+}
+
+document.addEventListener('click', function(e) {
+  const dd = document.getElementById('navbarDropdown');
+  const ue = document.getElementById('navbarUser');
+  if (!ue.contains(e.target)) dd.classList.remove('show');
+});
+
+function logout() {
+  ['artUser','xiaobei_auth_user_v1','xiaobei_auth_token_v1','xiaobei_auth_expires_at_v1'].forEach(key => {
+    localStorage.removeItem(key);
+    sessionStorage.removeItem(key);
+  });
+  location.href = 'login.html';
+}
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "stage": "1010F_REAL_FRONTEND_PREVIEW_ROUTE_SMOKE_AND_REVIEW_PACKAGE",
+  "final_status": "XIAOJIAO_REAL_FRONTEND_PREVIEW_ROUTE_SMOKE_AND_REVIEW_PACKAGE_PASS",
+  "zip_path": "docs/audit_packages/xiaojiao_real_frontend_preview_route_smoke_and_review_package_1010F.zip",
+  "zip_sha256": "98AC79C3E92A72076E6053365E69F94B2F465FC927A557B733A3A3C7A9325102",
+  "zip_entry_count": 7,
+  "zip_entries": [
+    "docs/foundation/xiaojiao_real_frontend_preview_route_smoke_and_review_package_1010F.md",
+    "docs/foundation/xiaojiao_real_frontend_preview_route_smoke_and_review_package_1010F.json",
+    "samples/xiaojiao_real_frontend_preview_route_smoke_and_review_package_1010F/preview_route_smoke_trace_1010F.json",
+    "docs/audit/xiaojiao_real_frontend_preview_route_smoke_and_review_package_1010F_result.json",
+    "docs/audit/xiaojiao_real_frontend_preview_route_smoke_and_review_package_1010F_report.md",
+    "scripts/validate_xiaojiao_real_frontend_preview_route_smoke_and_review_package_1010F.py",
+    "docs/audit_packages/xiaojiao_real_frontend_preview_route_smoke_and_review_package_1010F_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "forbidden_files_present": [],
+  "marker": "ALL_1010F_REAL_FRONTEND_PREVIEW_ROUTE_SMOKE_AND_REVIEW_PACKAGE_CHECKS_OK"
+}
